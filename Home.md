@@ -16,3 +16,5 @@ Welcome to the study wiki!
   *용어 2-1
 #문서링크
 [Test](https://github.com/Pyochangwoo/study)
+[미생성 문서1](https://github.com/Pyochangwoo/study/wiki/미생성)
+[[미생성 문서2]]
